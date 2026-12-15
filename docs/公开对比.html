@@ -119,12 +119,6 @@
   .plan.high{border-left:3px solid var(--amber)}
   .plan.top{border-left:3px solid var(--red)}
 
-  /* 品牌底栏 */
-  .footer{text-align:center;margin-top:40px;padding-top:24px;border-top:1px solid var(--line);color:var(--tx3);font-size:12.5px;line-height:2}
-  .footer .brand-line{display:inline-flex;align-items:center;gap:8px;margin-bottom:8px}
-  .footer .brand-line .logo-icon{width:24px;height:24px;border-radius:7px;background:var(--grad1);display:flex;align-items:center;justify-content:center;font-size:13px;font-weight:700;color:#06101f}
-  .footer a{color:var(--blue);text-decoration:none}
-
   /* 分享提示 */
   .share-note{text-align:center;font-size:12px;color:var(--tx3);margin-top:16px;padding:10px 16px;background:rgba(45,212,191,.05);border:1px solid rgba(45,212,191,.2);border-radius:10px}
 
@@ -268,24 +262,6 @@
     <a href="pricing.html" style="margin-top:8px;display:inline-block">← 返回选型参考入口</a>
   </div>
 
-  <!-- 品牌底栏 -->
-  <div class="footer">
-    <div class="brand-line">
-      <div class="logo-icon">N</div>
-      <b style="color:var(--tx2)">Nova Nexus · 星海智能</b>
-    </div>
-    <div>
-      价格数据：
-      <a href="https://openrouter.ai/api/v1/models" target="_blank">OpenRouter</a> ·
-      <a href="https://www.aipricing.guru/pricing/" target="_blank">AI Pricing Guru</a> ·
-      <a href="https://open.er-api.com" target="_blank">汇率 API</a>
-    </div>
-    <div>
-      性能指数：Artificial Analysis（国际） / SuperCLUE（中文）· 独立第三方评测<br>
-      价格口径均为各厂商公开标准价。
-      © Nova Nexus 星海智能 · <span id="genTime">—</span>
-    </div>
-  </div>
 </div>
 
 <footer class="sitefoot">
@@ -317,7 +293,6 @@ var M = D.meta, FX = M.fx || 7.1;
 
 document.getElementById('updateTime').textContent = M.date;
 document.getElementById('fxVal').textContent = FX;
-document.getElementById('genTime').textContent = M.generated_at;
 
 Chart.defaults.color = '#a0b0c8';
 Chart.defaults.borderColor = 'rgba(30,45,74,.8)';
